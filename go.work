@@ -1,0 +1,15 @@
+go 1.24.0
+
+use (
+	./common
+	./crypto
+	./master
+	./slave
+)
+
+replace (
+	journal-bot-crypto v1.0.0 => crypto v1.0.0
+	journal-bot-master v1.0.0 => master v1.0.0
+	journal-bot-slave v1.0.0 => slave v1.0.0
+	journal-bot-common v1.0.0 => common v1.0.0
+)
